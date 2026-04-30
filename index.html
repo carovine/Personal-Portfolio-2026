@@ -1,0 +1,588 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Caroline Vineeta · Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@300;400;500;600;700&family=Oxanium:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ─── LEFT NAV ─── -->
+    <nav class="leftnav">
+      <div class="nav-profile">
+        <div class="avatar-wrap-inner">
+          <div class="nav-avatar">C</div>
+          <div class="online-dot"></div>
+        </div>
+        <div class="nav-name" style="margin-top: 0.4rem">carovine</div>
+        <div class="nav-handle">Caroline Vineeta</div>
+      </div>
+
+      <div class="nav-item active" data-tab="about">
+        <span class="nav-icon"><i class="fa-solid fa-house"></i></span>
+        Overview
+      </div>
+      <div class="nav-item" data-tab="skills">
+        <span class="nav-icon"><i class="fa-solid fa-code"></i></span>
+        Skills
+        <span class="nav-badge">12+</span>
+      </div>
+      <div class="nav-item" data-tab="projects">
+        <span class="nav-icon"><i class="fa-solid fa-folder-open"></i></span>
+        Projects
+        <span class="nav-badge">3</span>
+      </div>
+      <div class="nav-item" data-tab="experience">
+        <span class="nav-icon"><i class="fa-solid fa-timeline"></i></span>
+        Experience
+      </div>
+
+      <div class="nav-footer">
+        <a href="https://linkedin.com" title="LinkedIn"
+          ><i class="fa-brands fa-linkedin-in"></i
+        ></a>
+        <a href="https://github.com/carovine" title="GitHub"
+          ><i class="fa-brands fa-github"></i
+        ></a>
+        <a href="mailto:caroline@example.com" title="Email"
+          ><i class="fa-solid fa-envelope"></i
+        ></a>
+      </div>
+    </nav>
+
+    <!-- ─── MAIN CONTENT ─── -->
+    <main class="main">
+      <div class="topbar">
+        <a class="crumb" target="_blank" href="https://github.com/carovine/"
+          >carovine</a
+        >
+        <span class="sep">/</span>
+        <span id="topbar-page">README.md</span>
+      </div>
+
+      <!-- ─── ABOUT ─── -->
+      <div class="section active" id="tab-about">
+        <!-- <div class="contrib-section">
+          <div class="contrib-header">
+            <span class="contrib-label">📊 <span id="contrib-count">0</span> contributions in the last year</span>
+            <span class="contrib-count">2024 → 2025</span>
+          </div>
+          <div class="contrib-grid" id="contrib-grid"></div>
+        </div> -->
+
+        <div class="readme-header">
+          <i
+            class="fa-solid fa-book"
+            style="color: var(--text-dim); font-size: 0.75rem"
+          ></i>
+          <span>README</span><span style="color: var(--text-dim)">.md</span>
+        </div>
+        <div class="readme-body">
+          <div class="about-hero">
+            <div class="about-intro">
+              <h1>👋 Hi, I'm Caroline Vineeta!</h1>
+              <div class="designation-wrap">
+                <span style="color: var(--text-dim)">~/role →</span>
+                <span class="designation"></span><span class="cursor"></span>
+              </div>
+              <p class="about-tagline">
+                Love to build cool and helpful stuff! Available for
+                <span class="highlight1">hire</span> &
+                <span class="highlight2">freelance</span> work.
+              </p>
+              <div class="about-actions">
+                <a
+                  class="btn btn-primary"
+                  href="CAROLINE VINEETA RESUME.pdf"
+                  download
+                >
+                  <i class="fa-solid fa-download"></i> Download Resume
+                </a>
+                <a
+                  class="btn btn-ghost"
+                  href="mailto:carvin2105@gmail.com"
+                  target="_blank"
+                >
+                  <i class="fa-solid fa-envelope"></i> Contact Me
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <hr class="about-divider" />
+
+          <div class="section-label">Other interests</div>
+          <div class="interests-grid">
+            <div class="interest-chip">Flashy websites</div>
+            <div class="interest-chip">Fashion</div>
+            <div class="interest-chip">Sewing</div>
+            <div class="interest-chip">Journaling</div>
+            <div class="interest-chip">Shopping</div>
+            <div class="interest-chip">Eating</div>
+            <div class="interest-chip">Exercise</div>
+            <div class="interest-chip">All things vintage</div>
+          </div>
+
+          <hr class="about-divider" />
+
+          <div class="stats-row">
+            <div class="stat-card">
+              <div class="stat-num">3+</div>
+              <div class="stat-label">Projects</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">12+</div>
+              <div class="stat-label">Technologies</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">2</div>
+              <div class="stat-label">Internships</div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- ─── SKILLS ─── -->
+      <div class="section" id="tab-skills">
+        <div class="page-header">
+          <div>
+            <div class="page-title">Tech Stack</div>
+            <div class="page-sub">
+              Languages, frameworks, and tools I work with
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <i class="fa-solid fa-code" style="color: var(--orange)"></i>
+              Languages
+            </div>
+            <div class="skill-tags">
+              <div class="skill-tag">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"
+                  /></svg
+                >HTML
+              </div>
+              <div class="skill-tag">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.413z"
+                  /></svg
+                >CSS
+              </div>
+              <div class="skill-tag">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.704-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"
+                  /></svg
+                >JavaScript
+              </div>
+              <div class="skill-tag">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09z"
+                  /></svg
+                >Python
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <i class="fa-solid fa-layer-group" style="color: var(--blue)"></i>
+              Frameworks
+            </div>
+            <div class="skill-tags">
+              <div class="skill-tag">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38a2.167 2.167 0 0 0-1.092-.278zm-.005 1.09c.07.025.141.058.204.094.513.297.77 1.397.57 2.875-.047.357-.114.728-.195 1.107-.95-.232-1.994-.408-3.12-.534a17.07 17.07 0 0 0-2.124-2.893c1.23-1.13 2.437-1.784 3.259-1.784zm-8.94 0c.822 0 2.03.654 3.257 1.78A17.032 17.032 0 0 0 9.07 6.772c-1.124.125-2.168.3-3.116.531a15.99 15.99 0 0 1-.195-1.098c-.2-1.474.056-2.573.57-2.87a.777.777 0 0 1 .397-.094zm4.538 2.458a16.49 16.49 0 0 1 1.235 1.692 37.476 37.476 0 0 0-2.47 0 16.24 16.24 0 0 1 1.235-1.692zM8.039 8.028c.52.053 1.066.118 1.627.212a17.21 17.21 0 0 0-.7 1.53c-.357-.654-.677-1.31-.927-1.96zm7.935.212c.56-.094 1.105-.16 1.626-.212-.25.647-.57 1.3-.927 1.954a17.13 17.13 0 0 0-.699-1.542zM8.044 9.37a17.16 17.16 0 0 0-.96 3.018 17.58 17.58 0 0 0-1.657-.74c.318-.673.694-1.337 1.127-1.988.47.126.966.225 1.49.298zm7.924 0c.523-.073 1.018-.172 1.488-.298.434.652.812 1.318 1.13 1.993-.59.24-1.136.48-1.659.742a17.29 17.29 0 0 0-.96-3.017zm-2.12.523a15.94 15.94 0 0 1 1.014 2.757A17.128 17.128 0 0 1 12.02 13c-.64 0-1.27-.031-1.884-.094a15.997 15.997 0 0 1 1.014-2.756 17.15 17.15 0 0 1 1.798-.257zm-3.683.21c.213.14.43.273.658.4-.17.56-.31 1.124-.42 1.688-.29-.166-.563-.337-.827-.51a15.9 15.9 0 0 1 .589-1.578zm5.567 0c.195.527.395 1.06.588 1.579-.265.173-.537.344-.827.51-.11-.564-.25-1.128-.42-1.688.228-.127.444-.26.659-.4zm-7.044.897c.124.427.268.866.43 1.306a17.17 17.17 0 0 0-1.38.52c.242-.62.56-1.222.95-1.826zm8.522 0c.39.604.707 1.204.948 1.822a17.38 17.38 0 0 0-1.38-.52c.162-.44.306-.879.432-1.302z"
+                  /></svg
+                >React
+              </div>
+              <div class="skill-tag">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M11.146 0h3.924v18.166c-2.013.382-3.491.535-5.096.535-4.791 0-7.288-2.166-7.288-6.32 0-4.002 2.65-6.6 6.753-6.6.637 0 1.121.05 1.707.203zm0 9.143a3.894 3.894 0 00-1.325-.204c-1.988 0-3.134 1.223-3.134 3.365 0 2.09 1.096 3.236 3.109 3.236.433 0 .79-.025 1.35-.102V9.142zM21.314 6.06v9.098c0 3.134-.229 4.638-.917 5.937-.637 1.249-1.478 2.039-3.211 2.905l-3.644-1.733c1.733-.815 2.574-1.53 3.109-2.625.561-1.121.739-2.421.739-5.835V6.059h3.924zM17.39.021h3.924v4.026H17.39z"
+                  /></svg
+                >Django
+              </div>
+              <div class="skill-tag">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M24 18.588a1.529 1.529 0 01-1.895-.72l-3.45-4.771-.5-.667-4.003 5.444a1.466 1.466 0 01-1.802.708l5.158-6.92-4.798-6.251a1.595 1.595 0 011.9.666l3.576 4.83 3.596-4.81a1.435 1.435 0 011.788-.668L21.708 7.9l-2.522 3.283a.666.666 0 000 .994l4.804 6.412zM.002 11.576l.42-2.075c1.154-4.103 5.858-5.81 9.094-3.27 1.895 1.489 2.368 3.597 2.275 5.973H1.116C.943 16.447 4.005 19.009 7.92 17.7a4.078 4.078 0 002.582-2.876c.207-.666.548-.78 1.174-.588a5.417 5.417 0 01-2.589 3.957 6.272 6.272 0 01-7.306-.933 6.575 6.575 0 01-1.64-3.858c0-.235-.08-.455-.134-.666A88.33 88.33 0 010 11.577zm1.127-.286h9.654c-.06-3.076-2.001-5.258-4.59-5.278-2.882-.04-4.944 2.094-5.071 5.264z"
+                  /></svg
+                >Express
+              </div>
+              <div class="skill-tag">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M11.998,24c-0.321,0-0.641-0.084-0.922-0.247l-2.936-1.737c-0.438-0.245-0.224-0.332-0.08-0.383 c0.585-0.203,0.703-0.25,1.328-0.604c0.065-0.037,0.151-0.023,0.218,0.017l2.256,1.339c0.082,0.045,0.197,0.045,0.272,0l8.795-5.076 c0.082-0.047,0.134-0.141,0.134-0.238V6.921c0-0.099-0.053-0.192-0.137-0.242l-8.791-5.072c-0.081-0.047-0.189-0.047-0.271,0 L3.075,6.68C2.99,6.729,2.936,6.825,2.936,6.921v10.15c0,0.097,0.054,0.189,0.139,0.235l2.409,1.392 c1.307,0.654,2.108-0.116,2.108-0.890V7.787c0-0.142,0.114-0.253,0.256-0.253h1.115c0.139,0,0.255,0.112,0.255,0.253v10.021 c0,1.745-0.95,2.745-2.604,2.745c-0.508,0-0.909,0-2.026-0.551L1.677,18.591c-0.57-0.329-0.922-0.945-0.922-1.604V6.921 c0-0.659,0.353-1.275,0.922-1.603l8.795-5.082c0.557-0.315,1.296-0.315,1.848,0l8.794,5.082 c0.570,0.329,0.924,0.944,0.924,1.603v10.066c0,0.659-0.354,1.275-0.924,1.604l-8.794,5.078 C12.643,23.916,12.324,24,11.998,24z"
+                  /></svg
+                >Node.js
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <i class="fa-solid fa-database" style="color: var(--green)"></i>
+              Databases &amp; Tools
+            </div>
+            <div class="skill-tags">
+              <div class="skill-tag">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M23.5594 14.7228a.5269.5269 0 0 0-.0563-.1191c-.139-.2632-.4768-.3418-1.0074-.2321-1.6533.3411-2.2935.1312-2.5256-.0191 1.342-2.0482 2.445-4.522 3.0411-6.8297.2714-1.0507.7982-3.5237.1222-4.7316a1.5641 1.5641 0 0 0-.1509-.235C21.6931.9086 19.8007.0248 17.5099.0005c-1.4947-.0158-2.7705.3461-3.1161.4794a9.449 9.449 0 0 0-.5159-.0816 8.044 8.044 0 0 0-1.3114-.1278c-1.1822-.0184-2.2038.2642-3.0498.8406-.8573-.3211-4.7888-1.645-7.2219.0788C.9359 2.1526.3086 3.8733.4302 6.3043c.0409.818.5069 3.334 1.2423 5.7436.4598 1.5065.9387 2.7019 1.4334 3.582.553.9942 1.1259 1.5933 1.7143 1.7895.4474.1491 1.1327.1441 1.8581-.7279.8012-.9635 1.5903-1.8258 1.9446-2.2069.4351.2355.9064.3625 1.39.3772a.0569.0569 0 0 0 .0004.0041 11.0312 11.0312 0 0 0-.2472.3054c-.3389.4302-.4094.5197-1.5002.7443-.3102.064-1.1344.2339-1.1464.8115-.0025.1224.0329.2309.0919.3268.2269.4231.9216.6097 1.015.6331 1.3345.3335 2.5044.092 3.3714-.6787-.017 2.231.0775 4.4174.3454 5.0874.2212.5529.7618 1.9045 2.4692 1.9043.2505 0 .5263-.0291.8296-.0941 1.7819-.3821 2.5557-1.1696 2.855-2.9059.1503-.8707.4016-2.8753.5388-4.1012.0169-.0703.0357-.1207.057-.1362.0007-.0005.0697-.0471.4272.0307a.3673.3673 0 0 0 .0443.0068l.2539.0223.0149.001c.8468.0384 1.9114-.1426 2.5312-.4308.6438-.2988 1.8057-1.0323 1.5951-1.6698z"
+                  /></svg
+                >PostgreSQL
+              </div>
+              <div class="skill-tag">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.217-.091-.424-.222-.6-.401-.545-.545-.676-1.342-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.605-.603.605-1.582 0-2.187"
+                  /></svg
+                >Git
+              </div>
+              <div class="skill-tag">💨 Tailwind CSS</div>
+              <div class="skill-tag">🔧 Postman</div>
+              <div class="skill-tag">🔌 REST APIs</div>
+              <div class="skill-tag">⚡ GSAP</div>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <i class="fa-solid fa-brain" style="color: var(--accent2)"></i>
+              Soft Skills
+            </div>
+            <div class="skill-tags">
+              <div class="skill-tag">🧩 Problem-Solving</div>
+              <div class="skill-tag">🔍 Detail-Oriented</div>
+              <div class="skill-tag">🇬🇧 English – Pro</div>
+              <div class="skill-tag">🇮🇳 Tamil – Native</div>
+              <div class="skill-tag">🇫🇷 French – Beginner</div>
+              <div class="skill-tag">🇯🇵 Japanese – Beginner</div>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <i class="fa-solid fa-rocket" style="color: var(--yellow)"></i>
+              Learning next
+            </div>
+            <div class="skill-tags">
+              <div class="skill-tag">☁️ AWS</div>
+              <div class="skill-tag">🐳 Docker</div>
+              <div class="skill-tag">🗄️ Advanced SQL</div>
+              <div class="skill-tag">🔐 JWT / RBAC</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ─── PROJECTS ─── -->
+      <div class="section" id="tab-projects">
+        <div class="page-header">
+          <div>
+            <div class="page-title">Projects</div>
+            <div class="page-sub">Things I've built</div>
+          </div>
+        </div>
+
+        <!-- <div class="projects-toolbar">
+          <span>Filter by tech:</span>
+          <button class="filter-btn active" data-filter="all">
+            <span class="filter-dot"></span>All
+          </button>
+          <button class="filter-btn" data-filter="react">
+            <span class="filter-dot" style="color: var(--accent3)"></span>React
+          </button>
+          <button class="filter-btn" data-filter="django">
+            <span class="filter-dot" style="color: var(--green)"></span>Django
+          </button>
+          <button class="filter-btn" data-filter="python">
+            <span class="filter-dot" style="color: var(--yellow)"></span>Python
+          </button>
+          <button class="filter-btn" data-filter="node">
+            <span class="filter-dot" style="color: var(--green)"></span>Node.js
+          </button>
+          <button class="filter-btn" data-filter="postgres">
+            <span class="filter-dot" style="color: var(--blue)"></span
+            >PostgreSQL
+          </button>
+        </div> -->
+
+        <div class="projects-grid" id="projects-grid">
+          <div class="project-card" data-techs="react,node,postgres">
+            <div class="project-img-wrap">
+              <img
+                src="project1.jpg"
+                alt="Recipe Finder"
+                onerror="
+                  this.parentElement.style.background =
+                    'linear-gradient(135deg,#7c3aed22,#ec489922)';
+                  this.style.display = 'none';
+                "
+              />
+              <div class="project-img-overlay">
+                <a href="#" class="overlay-btn overlay-btn-primary"
+                  ><i class="fa-solid fa-external-link-alt"></i> Demo</a
+                >
+                <a href="#" class="overlay-btn overlay-btn-ghost"
+                  ><i class="fa-brands fa-github"></i> Code</a
+                >
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-name">🍳 Recipe Finder</div>
+              <div class="project-desc">
+                A full-stack recipe discovery app where users can browse,
+                filter, and save their favorite recipes. Features user
+                authentication and a curated database.
+              </div>
+              <div class="project-footer">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">PostgreSQL</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-techs="django,python,postgres">
+            <div class="project-img-wrap">
+              <img
+                src="project2.jpg"
+                alt="Task Manager"
+                onerror="
+                  this.parentElement.style.background =
+                    'linear-gradient(135deg,#3fb95022,#06b6d422)';
+                  this.style.display = 'none';
+                "
+              />
+              <div class="project-img-overlay">
+                <a href="#" class="overlay-btn overlay-btn-primary"
+                  ><i class="fa-solid fa-external-link-alt"></i> Demo</a
+                >
+                <a href="#" class="overlay-btn overlay-btn-ghost"
+                  ><i class="fa-brands fa-github"></i> Code</a
+                >
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-name">📋 Task Manager</div>
+              <div class="project-desc">
+                A Django-powered productivity app with drag-and-drop kanban
+                boards, team collaboration, deadlines, and email notifications.
+              </div>
+              <div class="project-footer">
+                <span class="tech-tag">Django</span>
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">PostgreSQL</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-techs="react,node">
+            <div class="project-img-wrap">
+              <img
+                src="project3.jpg"
+                alt="Portfolio"
+                onerror="
+                  this.parentElement.style.background =
+                    'linear-gradient(135deg,#ec489922,#f9731622)';
+                  this.style.display = 'none';
+                "
+              />
+              <div class="project-img-overlay">
+                <a href="#" class="overlay-btn overlay-btn-primary"
+                  ><i class="fa-solid fa-external-link-alt"></i> Demo</a
+                >
+                <a href="#" class="overlay-btn overlay-btn-ghost"
+                  ><i class="fa-brands fa-github"></i> Code</a
+                >
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-name">🌐 This Portfolio</div>
+              <div class="project-desc">
+                A GitHub-inspired developer portfolio with animated typing,
+                contribution graphs, dark theme, and filterable project cards.
+                Meta!
+              </div>
+              <div class="project-footer">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="no-results" id="no-results" style="display: none">
+            <i class="fa-solid fa-folder-open"></i>
+            No projects match this filter yet — check back soon!
+          </div>
+        </div>
+      </div>
+
+      <!-- ─── EXPERIENCE ─── -->
+      <div class="section" id="tab-experience">
+        <div class="page-header">
+          <div>
+            <div class="page-title">Experience</div>
+            <div class="page-sub">My journey so far</div>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot current"></div>
+            <div class="timeline-card">
+              <div class="timeline-card-header">
+                <div>
+                  <div class="timeline-role">Frontend Developer Intern</div>
+                  <div class="timeline-company">🏢 TechStartup Co.</div>
+                </div>
+                <div class="timeline-date">Jan 2025 – Present</div>
+              </div>
+              <div class="timeline-card-body">
+                <div class="timeline-desc">
+                  Building and maintaining React components for a SaaS dashboard
+                  used by 5,000+ users. Collaborated with the design team to
+                  improve UI consistency and reduced load time by 30% through
+                  code splitting and lazy loading.
+                </div>
+                <div class="timeline-tags">
+                  <span class="timeline-tag">React</span>
+                  <span class="timeline-tag">TypeScript</span>
+                  <span class="timeline-tag">REST APIs</span>
+                  <span class="timeline-tag">Figma</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-card-header">
+                <div>
+                  <div class="timeline-role">Full-Stack Developer Intern</div>
+                  <div class="timeline-company">🏢 WebAgency Ltd.</div>
+                </div>
+                <div class="timeline-date">Jun 2024 – Dec 2024</div>
+              </div>
+              <div class="timeline-card-body">
+                <div class="timeline-desc">
+                  Developed and deployed Django REST APIs consumed by a React
+                  frontend. Designed PostgreSQL schemas and wrote optimized
+                  queries. Participated in daily stand-ups and bi-weekly sprint
+                  reviews.
+                </div>
+                <div class="timeline-tags">
+                  <span class="timeline-tag">Django</span>
+                  <span class="timeline-tag">Python</span>
+                  <span class="timeline-tag">PostgreSQL</span>
+                  <span class="timeline-tag">Docker</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-card-header">
+                <div>
+                  <div class="timeline-role">B.Tech – Computer Science</div>
+                  <div class="timeline-company">
+                    🎓 University of Engineering
+                  </div>
+                </div>
+                <div class="timeline-date">2021 – 2025</div>
+              </div>
+              <div class="timeline-card-body">
+                <div class="timeline-desc">
+                  Studied data structures, algorithms, database systems, and
+                  software engineering. Participated in two hackathons, winning
+                  Best UI/UX in 2023. Led a team of 4 for the final year
+                  capstone project.
+                </div>
+                <div class="timeline-tags">
+                  <span class="timeline-tag">Algorithms</span>
+                  <span class="timeline-tag">DBMS</span>
+                  <span class="timeline-tag">Software Engineering</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-card-header">
+                <div>
+                  <div class="timeline-role">Freelance Web Developer</div>
+                  <div class="timeline-company">🌍 Self-employed</div>
+                </div>
+                <div class="timeline-date">2022 – 2024</div>
+              </div>
+              <div class="timeline-card-body">
+                <div class="timeline-desc">
+                  Designed and built 6+ websites for local businesses and
+                  personal clients. Handled everything from requirements to
+                  deployment — HTML, CSS, JavaScript, and basic backend with
+                  Node.js.
+                </div>
+                <div class="timeline-tags">
+                  <span class="timeline-tag">HTML/CSS</span>
+                  <span class="timeline-tag">JavaScript</span>
+                  <span class="timeline-tag">Node.js</span>
+                  <span class="timeline-tag">Client Comms</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- bottom padding for status bar -->
+      <div style="height: 40px"></div>
+    </main>
+
+    <!-- ─── STATUS BAR ─── -->
+    <div class="status-bar">
+      <span><i class="fa-solid fa-code-branch"></i> main</span>
+      <span
+        ><i
+          class="fa-solid fa-circle"
+          style="color: var(--green); font-size: 0.5rem"
+        ></i>
+        Open to work</span
+      >
+      <span><i class="fa-solid fa-location-dot"></i> Chennai, India</span>
+      <span style="margin-left: auto"
+        ><i class="fa-brands fa-github"></i> carovine</span
+      >
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

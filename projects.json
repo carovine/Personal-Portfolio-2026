@@ -1,0 +1,20 @@
+[
+  {
+    "projectId": 1,
+    "name": "Recipe Finder",
+    "description": "A web application that allows users to search for recipes based on ingredients they have at home. The app uses a third-party API to fetch recipe data and provides a user-friendly interface for browsing and saving favorite recipes.",
+    "technologies": ["React", "Node.js", "Express", "MongoDB"]
+  },
+  {
+    "projectId": 2,
+    "name": "Issue Radar",
+    "description": "A personal portfolio website showcasing my projects, skills, and experience. The site is built with responsive design principles to ensure it looks great on all devices.",
+    "technologies": ["JavaScript", "Node.js", "React", "CSS"]
+  },
+  {
+    "projectId": 3,
+    "name": "Queue Up",
+    "description": "A task management application that helps users organize their to-do lists and track their progress. The app includes features such as task categorization, deadlines, and reminders.",
+    "technologies": ["Vue.js", "Firebase", "Bootstrap"]
+  }
+]
